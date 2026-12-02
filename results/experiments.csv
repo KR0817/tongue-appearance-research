@@ -1,0 +1,25 @@
+stage,model,population,n,targets,threshold,evaluation,macro_f1,micro_f1,macro_ap,notes
+public22,resnet18,TongueBench_internal_test,401,22,0.45,internal_image_group_test,0.622952621688204,0.6927875243664717,0.6615901264258137,401 images; patient independence unverified; different task from PSS18
+transfer14,frozen_public_resnet18,PSS127,127,14,0.45,initial_descriptive_transfer,0.31756941339322753,0.4725168756027001,0.47354880865868854,
+transfer14,public_training_prevalence,PSS127,127,14,0.1,initial_descriptive_transfer,0.426289859451814,0.5084745762711864,0.3042744656917885,Historical prevalence baseline threshold 0.1; model threshold 0.45
+transfer14,frozen_public_resnet18,TongueBench_internal_test,401,14,0.45,internal_image_group_test,0.6749999911402662,0.7458256029684601,0.7226446859997867,
+adapt14,resnet18_full224,PSS127,127,14,0.45,development_oof,0.47221470307398494,0.5551537070524413,0.5071837492319935,
+roi14,resnet18_roi384,PSS127,127,14,0.45,development_oof,0.5480361515148232,0.6057945566286216,0.5749435124218168,
+public_mixture14,control,PSS127,127,14,0.45,development_oof,0.5572208052915401,0.6101694915254238,0.5728727030885405,Not selected: AP below ROI baseline
+public_mixture14,expanded,PSS127,127,14,0.45,development_oof,0.5545492730680471,0.6127886323268206,0.572318605210618,Not selected: AP below ROI baseline
+original_fields,resnet18_original19,PSS127,127,19,0.45,development_oof,0.5008256154790536,0.5666235446313066,0.5328186842253688,
+original_fields,fold_training_prevalence19,PSS127,127,19,0.45,development_oof,0.13220638296206408,0.3131914893617021,0.283254694422643,
+original_fields,original19_projected14,PSS127,127,14,0.45,development_oof,0.5525269906417014,0.6060070671378092,0.5705394952748643,
+backbone18,resnet18,PSS127,127,18,0.45,development_oof,0.5101307422649268,0.5684485006518905,0.5484536728551732,ResNet is projected from original19; SSL keeps equal update budget
+backbone18,dino_frozen,PSS127,127,18,0.45,development_oof,0.5227866360032949,0.552228875582169,0.5366585161307187,ResNet is projected from original19; SSL keeps equal update budget
+backbone18,convnext,PSS127,127,18,0.45,development_oof,0.5534871659037497,0.5948387096774194,0.5730464829766553,ResNet is projected from original19; SSL keeps equal update budget
+backbone18,existing_ssl,PSS127,127,18,0.45,development_oof,0.538562869075234,0.5690213869086196,0.5653762158258878,ResNet is projected from original19; SSL keeps equal update budget
+backbone18,expanded_ssl,PSS127,127,18,0.45,development_oof,0.5302909085564975,0.5613577023498695,0.5556751847797382,ResNet is projected from original19; SSL keeps equal update budget
+retrain18,bce,PSS127,127,18,0.45,development_oof,0.5534871659037497,0.5948387096774194,0.5730464829766553,Fresh BCE reproduces selected historical ConvNeXt; ASL not selected
+public_stage13,bce,PSS127,127,13,0.45,public_only_on_reused_development,0.47343570890302356,0.5914332784184514,0.5849445332190917,13 observed compatible targets only
+public_stage13,bce,TongueBench_validation,393,13,0.45,public_validation,0.6630749080954318,0.7309812568908489,0.7152303753514174,13 observed compatible targets only
+retrain18,asl,PSS127,127,18,0.45,development_oof,0.5228911242064244,0.546533185020393,0.5679378194705431,Fresh BCE reproduces selected historical ConvNeXt; ASL not selected
+public_stage13,asl,PSS127,127,13,0.45,public_only_on_reused_development,0.5169102800238774,0.542766631467793,0.5735609859796115,13 observed compatible targets only
+public_stage13,asl,TongueBench_validation,393,13,0.45,public_validation,0.5926087793089581,0.6505931879066208,0.7123751766234195,13 observed compatible targets only
+reviewed_public48,fresh_bce,public48_selected,48,18,0.45,selected_sparse_assisted_reference,0.4359353680325548,0.4782608695652174,0.5405978366715063,427 observed cells; not representative external accuracy
+reviewed_public48,weighted_asl,public48_selected,48,18,0.45,selected_sparse_assisted_reference,0.513706436513454,0.5096359743040685,0.5092557523455348,427 observed cells; not representative external accuracy

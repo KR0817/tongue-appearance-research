@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tongue-appearance-research"
+version = "0.1.0"
+description = "Portable masked-label tongue appearance research workflow"
+requires-python = ">=3.10"
+license = "AGPL-3.0-only"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md", "licenses/*.txt"]
+dependencies = ["numpy>=1.26,<3", "torch>=2.7,<3", "torchvision>=0.22,<1", "Pillow>=11,<13", "scikit-learn>=1.7,<2"]
+
+[project.scripts]
+tongue-research = "tongue_research.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["tongue_research*"]
+
+[tool.setuptools.package-data]
+tongue_research = ["labels18.json"]

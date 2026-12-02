@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-02",
+  "release_version": "0.1.0",
+  "allowed_scope": [
+    "code",
+    "label_protocol",
+    "aggregate_results",
+    "licenses_and_documentation"
+  ],
+  "allowed_files": [
+    ".gitignore",
+    "DATA_CONTRACT.md",
+    "LICENSE",
+    "QUICKSTART_zh.md",
+    "README.md",
+    "RELEASE_MANIFEST.json",
+    "RESULTS.md",
+    "SOURCE_PROVENANCE.json",
+    "THIRD_PARTY_NOTICES.md",
+    "VALIDATION.md",
+    "licenses/DINOv2-Apache-2.0.txt",
+    "licenses/SAM-Apache-2.0.txt",
+    "licenses/YOLOv5-GPL-3.0.txt",
+    "licenses/torchvision-BSD-3-Clause.txt",
+    "protocol/annotation_guide20_zh.md",
+    "pyproject.toml",
+    "results/data_summary.json",
+    "results/experiments.csv",
+    "results/selected18_per_label.csv",
+    "tests/test_workflow.py",
+    "tongue_research/__init__.py",
+    "tongue_research/__main__.py",
+    "tongue_research/labels18.json",
+    "tongue_research/losses.py",
+    "tongue_research/workflow.py"
+  ],
+  "self_hash_excluded": "RELEASE_MANIFEST.json",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 133,
+      "sha256": "08ed2a0648b59e4c4e6281b6b87a684e7873482afc52567d8be237b3cf2e16d5"
+    },
+    {
+      "path": "DATA_CONTRACT.md",
+      "bytes": 4565,
+      "sha256": "dc604f01523a3c11041cc3bbc402abeb5a1c3460452bde17380b64d8ba6ab021"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 34523,
+      "sha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef"
+    },
+    {
+      "path": "QUICKSTART_zh.md",
+      "bytes": 3037,
+      "sha256": "b80a8a43ac7cad8c8ccc535326ac38d1e80fd96ca3d8abe9dbbbcaed24c76533"
+    },
+    {
+      "path": "README.md",
+      "bytes": 8473,
+      "sha256": "82ce22df06e9e542c786fd892999af2be1b9e894c98636fc580eee227796ac2e"
+    },
+    {
+      "path": "RESULTS.md",
+      "bytes": 2863,
+      "sha256": "7c21869a671b9d469198edb65aba8cd09671a70072a172e464e6ae2e79c03c2c"
+    },
+    {
+      "path": "SOURCE_PROVENANCE.json",
+      "bytes": 4110,
+      "sha256": "4bc50ca6ae648fe7ef445b719023e8eeb87b90e096fe5fbce34f9781f7ac7ce2"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "bytes": 2865,
+      "sha256": "ae005dabb7c0d796256b276a5d6a9dafe8399cb66b0201a9f67e24e811990af2"
+    },
+    {
+      "path": "VALIDATION.md",
+      "bytes": 2998,
+      "sha256": "a39dfb7af07da6b3fe7b6b65a6c8d60407a0758354e1ed8567750e2f671c5600"
+    },
+    {
+      "path": "licenses/DINOv2-Apache-2.0.txt",
+      "bytes": 11359,
+      "sha256": "600cc67cc4cb2f5ea317dcfc687ad1c74dc4bec8782bbe9db0afd83513b935b7"
+    },
+    {
+      "path": "licenses/SAM-Apache-2.0.txt",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "licenses/YOLOv5-GPL-3.0.txt",
+      "bytes": 35127,
+      "sha256": "7fa7e56c0db71105f4b59a6a0ac40225eb059876f85cd380383f7d7a066e68be"
+    },
+    {
+      "path": "licenses/torchvision-BSD-3-Clause.txt",
+      "bytes": 1517,
+      "sha256": "6502f676851cfe25f8af75531dfb32375b7325b73c37e7b43741fa422893e71d"
+    },
+    {
+      "path": "protocol/annotation_guide20_zh.md",
+      "bytes": 3874,
+      "sha256": "d4ef112c5505c4983f144a6ed4e6b4e27f289d2a556846e9f5aeaae4404fbf31"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 667,
+      "sha256": "e93088b34ac73980dfe3eedbced9b84d6c0dbdd9d064116a864844ba6c5132d3"
+    },
+    {
+      "path": "results/data_summary.json",
+      "bytes": 1139,
+      "sha256": "d74a99761a260f389a1552252ed6737a35d0de125e8feeb2fbd4cce062ef181a"
+    },
+    {
+      "path": "results/experiments.csv",
+      "bytes": 4089,
+      "sha256": "3ca78f1b995385cd5c85ba2e9af00775f9981234f26ef9e3f468bbc93590e7b1"
+    },
+    {
+      "path": "results/selected18_per_label.csv",
+      "bytes": 2685,
+      "sha256": "388c2c09124fa2c280238b4ee043ddfbaf4d4987301d2493c60b639f84dbfc91"
+    },
+    {
+      "path": "tests/test_workflow.py",
+      "bytes": 8604,
+      "sha256": "472a1c4f5ca2e3a3b23d8b29eac5f124caa67b02ab0c1888bab487b652665ca0"
+    },
+    {
+      "path": "tongue_research/__init__.py",
+      "bytes": 111,
+      "sha256": "d09d65631c9cbf3f07285293751f8dedf575012963a90c35dd522268a2581f28"
+    },
+    {
+      "path": "tongue_research/__main__.py",
+      "bytes": 8416,
+      "sha256": "6a5278a3d5ffcd40a066d851cdb4a7c60f6e84f8029c1aee9b3d12fe4500eb4c"
+    },
+    {
+      "path": "tongue_research/labels18.json",
+      "bytes": 2241,
+      "sha256": "d99d98295255b957a5eb2b3ea19519a87d3108d05e573697036306c2172edcec"
+    },
+    {
+      "path": "tongue_research/losses.py",
+      "bytes": 2929,
+      "sha256": "83779ad9f70d009ed49ca75696b9d15ede47879038ee59cef6cd5c6edec31734"
+    },
+    {
+      "path": "tongue_research/workflow.py",
+      "bytes": 21626,
+      "sha256": "b3ad42e96b624e2b9ae98b3107101e7c5fe8f229cc43604f174d3e01dac95175"
+    }
+  ],
+  "checks": {
+    "experiments_preserved": 24,
+    "per_label_rows_preserved": 18,
+    "unit_tests_passed": 10,
+    "cli_integration": "PASS",
+    "synthetic_only": true,
+    "historical_refit_performed": false
+  }
+}

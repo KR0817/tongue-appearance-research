@@ -1,0 +1,103 @@
+{
+  "release": "0.1.0",
+  "date": "2026-12-02",
+  "source_scope": "code, protocol, aggregate results only",
+  "historical_pipeline_reproduction": false,
+  "sources": [
+    {
+      "source_id": "masked_asl",
+      "source_filename": "losses.py",
+      "source_sha256": "b8a2cadb6911cb198c16f68dd115f23bc42e7e9331046b579dc6931a01cc77e7",
+      "change": "weighted_masked_asl copied with original numerical behavior"
+    },
+    {
+      "source_id": "convnext_training",
+      "source_filename": "convnext_train.py",
+      "source_sha256": "9cb881a39a86ba0e4a2feb3da7d582b79fb47d0c0c34414a94708a8e230e117f",
+      "change": "BCE copied; configurable final-stage training, freeze mode, unknown-head restoration and reload verification adapted"
+    },
+    {
+      "source_id": "common",
+      "source_filename": "common.py",
+      "source_sha256": "97b5c5fa17e3ddfc38a66fb7f66435a3f7a380f254c0fd6bc5c1b2489aaad3e5",
+      "change": "train-only positive_weights copied; local hard-coded paths removed"
+    },
+    {
+      "source_id": "retrain_runner",
+      "source_filename": "runner.py",
+      "source_sha256": "8c41fda9c1074c64b2e551d8f50db6db89acc281f66f14758293d92fcd712b9d",
+      "change": "BCE/ASL paired design retained as independent CLI runs; historical pipeline not copied"
+    },
+    {
+      "source_id": "frozen_feature_training",
+      "source_filename": "dino_train.py",
+      "source_sha256": "f86f0d49d8041568ecb22bb3aba93363823eae54fd3f11a6b3c4f33b3a08c363",
+      "change": "conceptual provenance only; portable linear AdamW head is a different implementation, not original DINO prior-shrinkage solver"
+    },
+    {
+      "source_id": "labels18",
+      "source_filename": "labels.json",
+      "source_sha256": "fe72aabb7256262b8d6bad933863c8f017e700a0aefdf2dcafee56042082de96",
+      "change": "private workbook column coordinates removed"
+    },
+    {
+      "source_id": "protocol20",
+      "source_filename": "annotation_guide_draft.md",
+      "source_sha256": "50ed4ea52db8f9a2d6d93d01d4b7e856b8b1e0c8e198c17be38ecb4fc20cec1e",
+      "change": "reviewer operational codes replaced by role description; qualitative criteria unchanged"
+    },
+    {
+      "source_id": "experiment_aggregates",
+      "source_filename": "experiment_results.csv",
+      "source_sha256": "66fd3de401f9615c81fa0acdef212863968b575c1bf644280b56ae36c35f7811",
+      "change": "24 aggregate rows retained; source and json_key internal locators removed"
+    },
+    {
+      "source_id": "per_label_aggregates",
+      "source_filename": "selected_model_per_label.csv",
+      "source_sha256": "388c2c09124fa2c280238b4ee043ddfbaf4d4987301d2493c60b639f84dbfc91",
+      "change": "18 aggregate label rows copied"
+    },
+    {
+      "source_id": "data_summary",
+      "source_filename": "data_annotation_summary.json",
+      "source_sha256": "33d540e70ec977a1f508f6edb2b5cc7d471efc25d2a296e45bdf247914c89751",
+      "change": "participant basis generalized to remove individual record identifier"
+    }
+  ],
+  "upstream": [
+    {
+      "name": "TongueDiagnosis",
+      "url": "https://github.com/TonguePicture-SKaRD/TongueDiagnosis",
+      "commit": "0e8ecca688738ce627cdf47a0fc946bceb923859",
+      "license": "AGPL-3.0"
+    },
+    {
+      "name": "YOLOv5",
+      "url": "https://github.com/ultralytics/yolov5/tree/v7.0",
+      "revision": "v7.0",
+      "license": "GPL-3.0",
+      "included_code": false
+    },
+    {
+      "name": "DINOv2",
+      "url": "https://github.com/facebookresearch/dinov2",
+      "commit": "7764ea0f912e53c92e82eb78a2a1631e92725fc8",
+      "license": "Apache-2.0 standard DINOv2 code",
+      "included_code": false
+    },
+    {
+      "name": "torchvision",
+      "url": "https://github.com/pytorch/vision/tree/v0.22.1",
+      "revision": "v0.22.1",
+      "license": "BSD-3-Clause",
+      "included_code": false
+    },
+    {
+      "name": "Segment Anything",
+      "url": "https://github.com/facebookresearch/segment-anything",
+      "license": "Apache-2.0",
+      "included_code": false
+    }
+  ]
+}

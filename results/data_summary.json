@@ -1,0 +1,38 @@
+{
+  "as_of": "2026-12-02",
+  "public_inventory": {
+    "total": 8652,
+    "by_source": {
+      "tonguebench": 2660,
+      "tonguexpert": 5992
+    },
+    "has_any_source_human_annotation": 4246,
+    "train_eligible": 7776,
+    "primary_train_eligible": 3371
+  },
+  "public_supervised_pool": 2586,
+  "expanded_ssl_pool": 7776,
+  "participants": 127,
+  "participant_basis": "127 participants confirmed through source identity checks and explicit linkage attestation; cohort repeatedly used for development",
+  "historical_similarity_components": 75,
+  "untouched_external_test_eligible": false,
+  "public48": {
+    "sample_count": 48,
+    "target_count": 20,
+    "reviewed_cells": 463,
+    "positive_cells": 146,
+    "negative_cells": 317,
+    "unreviewed_cells": 497,
+    "independent_consensus": false,
+    "eligible_for_training": false
+  },
+  "blind_protocol": {
+    "status": "clinically_confirmed",
+    "annotation_enabled": true,
+    "human_labels_added": 0
+  },
+  "clinical_inference_validated": false,
+  "trained_targets": 18,
+  "review_targets": 20,
+  "public_exactly_compatible_targets": 13
+}
